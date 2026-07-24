@@ -1,0 +1,12 @@
+# macOS
+.DS_Store
+
+# Microsoft Office temp files
+~$*
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
