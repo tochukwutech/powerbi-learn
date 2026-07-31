@@ -9,7 +9,7 @@ from download_csv import download_kaggle_dataset
 # Build a data/ path relative to THIS script's location, not the terminal's location
 data_path = os.path.join(os.path.dirname(__file__), 'data')
 
-# Download (or re-download) the dataset and get the CSV path
+# Download (or re-download) the dataset and get the CSV patj
 csv_files = download_kaggle_dataset("chadwambles/supermarket-sales", download_path=data_path)
 
 if csv_files:
